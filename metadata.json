@@ -1,0 +1,7 @@
+{
+  "name": "MRS-AI — Minda-Resilien Sarawak",
+  "description": "Ejen AI sokongan emosi empati, saringan DASS-21, teknik CBT dan latihan pernafasan peka budaya Sarawak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
